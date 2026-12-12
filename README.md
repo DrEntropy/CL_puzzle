@@ -51,3 +51,19 @@ Challenge pars are **8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 26**. These measu
 ## Assets
 
 The original SVG board, logo, character and icons are local. [DM Sans](https://fontsource.org/fonts/dm-sans), [Space Grotesk](https://fontsource.org/fonts/space-grotesk) and [Caveat](https://fontsource.org/fonts/caveat) are bundled under the SIL Open Font License. Their notices are in [fonts](src/cl_puzzle/static/fonts).
+
+## How Fliplogic was created
+
+Created by **GPT-6.3 Astra "Extra High"**.
+
+### Original prompt
+
+> This folder is set up to use UV so use that.  Just teh default uv init was done. Design and implement a polished browser-based puzzle game based on Hearn and Demaine's nondeterministic constraint logic.
+>
+> Study the original mathematical formulation and faithfully implement its rules. Create an exact state-space solver and use it to generate puzzles of increasing difficulty.
+>
+> Develop an interactive tutorial that progresses from simple AND and OR vertices to sophisticated computational gadgets. Include animated transitions, hints, undo, a level editor, and visual explanations of how the gadgets work.
+>
+> Use automated testing to verify the mathematical correctness of the implementation. Evaluate the generated puzzles computationally before including them.
+>
+> Make this both a genuinely enjoyable game and an educational introduction to computational complexity.

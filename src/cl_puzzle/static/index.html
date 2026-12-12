@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7ef" />
+    <title>Fliplogic · A constraint logic puzzle game</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <button class="brand" data-view="play">
+          <img src="logo.svg" alt="" width="46" height="46" />Fliplogic
+        </button>
+        <nav aria-label="Main">
+          <button data-view="play"><i data-icon="game"></i>Play</button>
+          <button data-view="levels"><i data-icon="grid"></i>Levels</button>
+          <button data-view="editor"><i data-icon="pencil"></i>Editor</button>
+          <button data-view="guide"><i data-icon="book"></i>Guide</button>
+        </nav>
+        <div class="utilities">
+          <button id="audio" class="round"></button>
+          <button id="help" class="round" title="How to play (?)" aria-label="How to play">
+            <i data-icon="help"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="app" class="wrap"></main>
+    <dialog id="modal"></dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <noscript>Please enable JavaScript to play Fliplogic.</noscript>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

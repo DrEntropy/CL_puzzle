@@ -1,14 +1,18 @@
 # Fliplogic
 
+**[Play Fliplogic in your browser](https://drentropy.github.io/CL_puzzle/)**
+
 A browser puzzle game about nondeterministic constraint logic (NCL). Reverse the marked arrow without starving a gate. Six interactive lessons lead from a single AND gate to a lockable bit of memory. Twelve generated challenges follow.
 
-## Play
+## Run locally
 
 ```sh
 uv run cl-puzzle
 ```
 
-Open [the game](http://127.0.0.1:8000/). Use `uv run cl-puzzle --port 8042` to choose another port. The server listens on loopback. It serves only static files, with local fonts and no external scripts. Python 3.12 or later is required. After setup, playing needs no network connection. To skip development tools on first install, use `uv run --no-dev cl-puzzle`.
+Open [the local game](http://127.0.0.1:8000/). Use `uv run cl-puzzle --port 8042` to choose another port. The server listens on loopback. It serves only static files, with local fonts and no external scripts. Python 3.12 or later is required. After setup, playing needs no network connection. To skip development tools on first install, use `uv run --no-dev cl-puzzle`.
+
+## How to play
 
 - Click an edge to reverse it. Click a gate to inspect it. A counter of **3 / 2** means 3 units of weight point in and the gate needs at least 2.
 - In levels 1 and 2, choose **Show sums** to replace the AND and OR labels with the weights of the incoming wires. Flip a wire and watch the sum change. Both gates have the same minimum of 2.
